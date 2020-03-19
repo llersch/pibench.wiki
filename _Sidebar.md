@@ -1,5 +1,6 @@
 **Contents**
 * [[Home | Home]]
+* [[Building | Building]]
 * [[Running | Running]]
 * [[Intel PCM | Intel PCM]]
 * [[OpenMP | OpenMP]]
