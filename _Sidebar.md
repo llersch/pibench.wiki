@@ -9,4 +9,4 @@
 * Internals
   * Key Generator
   * Value Generator
-  * Operation Generator
+  * Opcode Generator
