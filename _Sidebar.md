@@ -7,6 +7,6 @@
 * [[Skipping Load Phase | Skipping Load Phase]]
 * [[Tail Latency | Tail Latency]]
 * Internals
-** Key Generator
-** Value Generator
-** Operation Generator
+  * Key Generator
+  * Value Generator
+  * Operation Generator
